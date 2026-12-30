@@ -70,6 +70,10 @@
 	"peerDependencies": {
 		"@oh-my-pi/pi-coding-agent": ">=16.4.6"
 	},
+	"overrides": {
+		"puppeteer-core": "25.19.0",
+		"htmlparser2": "11.0.0"
+	},
 	"devDependencies": {
 		"@oh-my-pi/pi-coding-agent": "16.5.2",
 		"@types/bun": "^1.5.0",
